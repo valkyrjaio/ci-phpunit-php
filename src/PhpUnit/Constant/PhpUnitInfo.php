@@ -26,5 +26,5 @@ final class PhpUnitInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'November 30 2026 16:51:57 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 9 2026 18:13:44 MST';
 }
