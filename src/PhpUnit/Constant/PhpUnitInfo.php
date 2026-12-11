@@ -19,12 +19,12 @@ final class PhpUnitInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.6.98';
+    public const string VERSION = '26.6.99';
 
     /**
      * The PhpUnit package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 9 2026 18:13:44 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 10 2026 21:01:56 MST';
 }
