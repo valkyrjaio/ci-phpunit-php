@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b0731f3a1e5a27f2b3aff439ce8528e9",
+    "content-hash": "2de72ec837b1d5d76a40c51cc7220869",
     "packages": [],
     "packages-dev": [
         {
@@ -1693,12 +1693,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "4c72bf74a89deca6ff4f19e4da397834b1e4da17"
+                "reference": "2c5e30ab197629d2f14346beabada2f8f1135f67"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/4c72bf74a89deca6ff4f19e4da397834b1e4da17",
-                "reference": "4c72bf74a89deca6ff4f19e4da397834b1e4da17",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/2c5e30ab197629d2f14346beabada2f8f1135f67",
+                "reference": "2c5e30ab197629d2f14346beabada2f8f1135f67",
                 "shasum": ""
             },
             "require": {
@@ -1797,8 +1797,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-12T05:47:55+00:00",
-            "published-time": "2026-12-12T05:48:01+00:00"
+            "time": "2026-12-12T22:37:54+00:00",
+            "published-time": "2026-12-12T22:37:59+00:00"
         },
         {
             "name": "webmozart/assert",
