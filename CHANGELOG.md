@@ -1,6 +1,12 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phpunit/compare/v26.6.102...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phpunit/compare/v26.6.103...26.x)
+
+## [v26.6.103](https://github.com/valkyrjaio/phpunit/compare/v26.6.102...v26.6.103) - 2026-12-15
+
+* [Workflow] ci: Update .github workflow refs to v26.27.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpunit-php/pull/456
+* [Workflow] ci: Update .github workflow refs to v26.28.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpunit-php/pull/458
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpunit-php/pull/454
 
 ## [v26.6.102](https://github.com/valkyrjaio/phpunit/compare/v26.6.101...v26.6.102) - 2026-12-13
 
