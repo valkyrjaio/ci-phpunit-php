@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3ec407060de1cb58cdef33f346c70a99",
+    "content-hash": "e46df8faea07735babfbf0124c3ff2ef",
     "packages": [],
     "packages-dev": [
         {
@@ -101,7 +101,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-05-06T08:26:05+00:00"
+            "time": "2026-05-06T08:26:05+00:00",
+            "published-time": "2026-05-06T12:56:03+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -148,7 +149,8 @@
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
                 "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.1"
             },
-            "time": "2026-12-03T16:54:54+00:00"
+            "time": "2026-12-03T16:54:54+00:00",
+            "published-time": "2026-12-03T17:01:37+00:00"
         },
         {
             "name": "slevomat/coding-standard",
@@ -213,7 +215,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T06:14:25+00:00"
+            "time": "2026-11-26T06:14:25+00:00",
+            "published-time": "2026-11-26T06:36:39+00:00"
         },
         {
             "name": "squizlabs/php_codesniffer",
@@ -297,7 +300,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-08-06T02:45:27+00:00"
+            "time": "2026-08-06T02:45:27+00:00",
+            "published-time": "2026-08-06T02:57:35+00:00"
         },
         {
             "name": "valkyrja/ci-phpcodesniffer",
@@ -345,7 +349,8 @@
                 "issues": "https://github.com/valkyrjaio/ci-phpcodesniffer-php/issues",
                 "source": "https://github.com/valkyrjaio/ci-phpcodesniffer-php/tree/v26.3.106"
             },
-            "time": "2026-12-14T02:20:01+00:00"
+            "time": "2026-12-14T02:20:01+00:00",
+            "published-time": "2026-12-14T02:20:10+00:00"
         }
     ],
     "aliases": [],
@@ -357,5 +362,5 @@
         "php": ">=8.4.27"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
