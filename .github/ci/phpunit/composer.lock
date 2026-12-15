@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "43591471e50141ff66adc35fc336730d",
+    "content-hash": "c42fcae3a21025bb4ecf0f1dac37658e",
     "packages": [],
     "packages-dev": [
         {
@@ -1902,27 +1902,27 @@
         },
         {
             "name": "sebastian/comparator",
-            "version": "8.4.0",
+            "version": "8.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/comparator.git",
-                "reference": "3b070e608146cba00fd6fd1f0ffba89e5a8897fb"
+                "reference": "30c8991bd39dfa61c4d6b55ea520441cd900c475"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/3b070e608146cba00fd6fd1f0ffba89e5a8897fb",
-                "reference": "3b070e608146cba00fd6fd1f0ffba89e5a8897fb",
+                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/30c8991bd39dfa61c4d6b55ea520441cd900c475",
+                "reference": "30c8991bd39dfa61c4d6b55ea520441cd900c475",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
                 "ext-mbstring": "*",
                 "php": ">=8.4",
-                "sebastian/diff": "^9.0",
-                "sebastian/exporter": "^8.2"
+                "sebastian/diff": "^9.0.1",
+                "sebastian/exporter": "^8.2.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.3"
+                "phpunit/phpunit": "^13.5.2"
             },
             "suggest": {
                 "ext-bcmath": "For comparing BcMath\\Number objects"
@@ -1970,7 +1970,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/comparator/issues",
                 "security": "https://github.com/sebastianbergmann/comparator/security/policy",
-                "source": "https://github.com/sebastianbergmann/comparator/tree/8.4.0"
+                "source": "https://github.com/sebastianbergmann/comparator/tree/8.4.1"
             },
             "funding": [
                 {
@@ -1984,14 +1984,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/comparator",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-08-07T07:23:13+00:00",
-            "published-time": "2026-08-07T07:23:29+00:00"
+            "time": "2026-12-14T09:38:14+00:00",
+            "published-time": "2026-12-14T09:40:00+00:00"
         },
         {
             "name": "sebastian/complexity",
@@ -4229,16 +4225,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.24.5",
+            "version": "v26.24.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "b887fdfb7c0cb494aa6ce73ef5430dffe6cfe212"
+                "reference": "d701ff6366c44a98ea637753094609ed52c4c6b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/b887fdfb7c0cb494aa6ce73ef5430dffe6cfe212",
-                "reference": "b887fdfb7c0cb494aa6ce73ef5430dffe6cfe212",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/d701ff6366c44a98ea637753094609ed52c4c6b8",
+                "reference": "d701ff6366c44a98ea637753094609ed52c4c6b8",
                 "shasum": ""
             },
             "require": {
@@ -4251,7 +4247,7 @@
             },
             "conflict": {
                 "async-aws/sqs": "<2.9.0",
-                "filp/whoops": "<2.19.4",
+                "filp/whoops": "<2.19.5",
                 "firebase/php-jwt": "<7.3.0",
                 "google/cloud-pubsub": "<2.26.0",
                 "guzzlehttp/guzzle": "<7.18.0",
@@ -4262,14 +4258,14 @@
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
                 "phpmailer/phpmailer": "<7.5.0",
-                "predis/predis": "<3.8.0",
+                "predis/predis": "<3.8.1",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.31.1",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
                 "async-aws/sqs": "^2.9.0",
-                "filp/whoops": "^2.19.4",
+                "filp/whoops": "^2.19.5",
                 "firebase/php-jwt": "^7.3.0",
                 "google/cloud-pubsub": "^2.26.0",
                 "guzzlehttp/guzzle": "^7.18.0",
@@ -4280,7 +4276,7 @@
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
                 "phpmailer/phpmailer": "^7.5.0",
-                "predis/predis": "^3.8.0",
+                "predis/predis": "^3.8.1",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.31.1",
                 "vonage/client-core": "^4.15.0"
@@ -4292,7 +4288,7 @@
                 "ext-pdo": "Required to use the default ORM adapter (*)",
                 "ext-redis": "Required to use the default Cache store (^4.0|^5.0).",
                 "ext-sodium": "Required to use the default Crypt adapters and/or JWT EdDSA Algorithm (*)",
-                "filp/whoops": "Required to use the default Throwable handler (^2.19.4)",
+                "filp/whoops": "Required to use the default Throwable handler (^2.19.5)",
                 "firebase/php-jwt": "Required to use the default Jwt adapter (^7.3.0)",
                 "google/cloud-pubsub": "Required to use the Pub/Sub Queue processor (^2.26.0).",
                 "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.18.0).",
@@ -4304,7 +4300,7 @@
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
                 "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
-                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.0).",
+                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.1).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
                 "twig/twig": "Required to use the Twig View engine (^3.31.1).",
@@ -4334,10 +4330,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.24.5"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.24.6"
             },
-            "time": "2026-12-13T04:18:05+00:00",
-            "published-time": "2026-12-13T04:18:14+00:00"
+            "time": "2026-12-14T03:45:50+00:00",
+            "published-time": "2026-12-14T03:45:59+00:00"
         }
     ],
     "aliases": [],
