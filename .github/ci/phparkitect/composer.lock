@@ -1641,16 +1641,16 @@
         },
         {
             "name": "valkyrja/ci-phparkitect",
-            "version": "v26.7.110",
+            "version": "v26.7.111",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phparkitect-php.git",
-                "reference": "db4e8707c624dc6275995174ace1f4222416b6b4"
+                "reference": "0ff2d367469fb598aa83428d73367388449f2c1b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/db4e8707c624dc6275995174ace1f4222416b6b4",
-                "reference": "db4e8707c624dc6275995174ace1f4222416b6b4",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/0ff2d367469fb598aa83428d73367388449f2c1b",
+                "reference": "0ff2d367469fb598aa83428d73367388449f2c1b",
                 "shasum": ""
             },
             "require": {
@@ -1682,10 +1682,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phparkitect-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.110"
+                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.111"
             },
-            "time": "2026-12-16T20:10:37+00:00",
-            "published-time": "2026-12-16T20:10:50+00:00"
+            "time": "2026-12-17T17:05:27+00:00",
+            "published-time": "2026-12-17T17:05:37+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -1693,12 +1693,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "ed1f28a51a38acffc7d04580fd15faa222f86330"
+                "reference": "1bbef6525e584856ac7c2f18979538c0cf58a38c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/ed1f28a51a38acffc7d04580fd15faa222f86330",
-                "reference": "ed1f28a51a38acffc7d04580fd15faa222f86330",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/1bbef6525e584856ac7c2f18979538c0cf58a38c",
+                "reference": "1bbef6525e584856ac7c2f18979538c0cf58a38c",
                 "shasum": ""
             },
             "require": {
@@ -1797,8 +1797,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-17T15:20:25+00:00",
-            "published-time": "2026-12-17T15:20:31+00:00"
+            "time": "2026-12-18T05:12:35+00:00",
+            "published-time": "2026-12-18T05:12:40+00:00"
         },
         {
             "name": "webmozart/assert",
