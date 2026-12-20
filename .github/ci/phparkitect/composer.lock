@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "68aa6549b46d31ed4261242acb1c4023",
+    "content-hash": "a04e717d78ca9495ed121cd0770f9921",
     "packages": [],
     "packages-dev": [
         {
@@ -1641,16 +1641,16 @@
         },
         {
             "name": "valkyrja/ci-phparkitect",
-            "version": "v26.7.112",
+            "version": "v26.7.113",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phparkitect-php.git",
-                "reference": "ccd199269948d5c283d69678ec2a9e65d8872956"
+                "reference": "2d13725da0d7689f505d4210cdad0bed3b3bd12b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/ccd199269948d5c283d69678ec2a9e65d8872956",
-                "reference": "ccd199269948d5c283d69678ec2a9e65d8872956",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/2d13725da0d7689f505d4210cdad0bed3b3bd12b",
+                "reference": "2d13725da0d7689f505d4210cdad0bed3b3bd12b",
                 "shasum": ""
             },
             "require": {
@@ -1682,10 +1682,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phparkitect-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.112"
+                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.113"
             },
-            "time": "2026-12-18T16:53:51+00:00",
-            "published-time": "2026-12-18T16:54:01+00:00"
+            "time": "2026-12-19T16:06:22+00:00",
+            "published-time": "2026-12-19T16:06:31+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -1693,12 +1693,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "eae64ae74edfff86a43d4b96199c8db273da85d0"
+                "reference": "3dce74417238a36ea507d1433ee860f28bccb898"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/eae64ae74edfff86a43d4b96199c8db273da85d0",
-                "reference": "eae64ae74edfff86a43d4b96199c8db273da85d0",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/3dce74417238a36ea507d1433ee860f28bccb898",
+                "reference": "3dce74417238a36ea507d1433ee860f28bccb898",
                 "shasum": ""
             },
             "require": {
@@ -1722,7 +1722,7 @@
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
                 "phpmailer/phpmailer": "<7.5.0",
-                "predis/predis": "<3.8.1",
+                "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.31.1",
                 "vonage/client-core": "<4.15.0"
@@ -1740,7 +1740,7 @@
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
                 "phpmailer/phpmailer": "^7.5.0",
-                "predis/predis": "^3.8.1",
+                "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.31.1",
                 "vonage/client-core": "^4.15.0"
@@ -1764,7 +1764,7 @@
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
                 "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
-                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.1).",
+                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
                 "twig/twig": "Required to use the Twig View engine (^3.31.1).",
@@ -1797,8 +1797,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-18T17:54:01+00:00",
-            "published-time": "2026-12-18T17:54:06+00:00"
+            "time": "2026-12-19T16:59:41+00:00",
+            "published-time": "2026-12-19T16:59:46+00:00"
         },
         {
             "name": "webmozart/assert",
