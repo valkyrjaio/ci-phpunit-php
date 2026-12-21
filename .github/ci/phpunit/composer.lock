@@ -2949,16 +2949,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -2967,11 +2967,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -2989,7 +2988,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -2997,8 +2996,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00",
-            "published-time": "2024-10-20T05:09:39+00:00"
+            "time": "2026-12-21T06:49:43+00:00",
+            "published-time": "2026-12-21T06:50:45+00:00"
         },
         {
             "name": "symfony/config",
@@ -4155,16 +4154,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.25.1",
+            "version": "v26.25.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "3dce74417238a36ea507d1433ee860f28bccb898"
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/3dce74417238a36ea507d1433ee860f28bccb898",
-                "reference": "3dce74417238a36ea507d1433ee860f28bccb898",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
                 "shasum": ""
             },
             "require": {
@@ -4190,7 +4189,7 @@
                 "phpmailer/phpmailer": "<7.5.0",
                 "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
-                "twig/twig": "<3.31.1",
+                "twig/twig": "<3.32.0",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
@@ -4208,7 +4207,7 @@
                 "phpmailer/phpmailer": "^7.5.0",
                 "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
-                "twig/twig": "^3.31.1",
+                "twig/twig": "^3.32.0",
                 "vonage/client-core": "^4.15.0"
             },
             "suggest": {
@@ -4233,7 +4232,7 @@
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
-                "twig/twig": "Required to use the Twig View engine (^3.31.1).",
+                "twig/twig": "Required to use the Twig View engine (^3.32.0).",
                 "vonage/client-core": "Required to use the default SMS adapter (^4.15.0)."
             },
             "type": "project",
@@ -4260,10 +4259,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.1"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.2"
             },
-            "time": "2026-12-19T16:59:41+00:00",
-            "published-time": "2026-12-19T16:59:50+00:00"
+            "time": "2026-12-20T17:12:57+00:00",
+            "published-time": "2026-12-20T17:13:06+00:00"
         }
     ],
     "aliases": [],
