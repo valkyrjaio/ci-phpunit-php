@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a04e717d78ca9495ed121cd0770f9921",
+    "content-hash": "221cf0c0f614e3a6601230bee183b08b",
     "packages": [],
     "packages-dev": [
         {
@@ -1641,16 +1641,16 @@
         },
         {
             "name": "valkyrja/ci-phparkitect",
-            "version": "v26.7.113",
+            "version": "v26.7.114",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phparkitect-php.git",
-                "reference": "2d13725da0d7689f505d4210cdad0bed3b3bd12b"
+                "reference": "bf23b734af851a2aabc8229777c68dac038bcd4d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/2d13725da0d7689f505d4210cdad0bed3b3bd12b",
-                "reference": "2d13725da0d7689f505d4210cdad0bed3b3bd12b",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/bf23b734af851a2aabc8229777c68dac038bcd4d",
+                "reference": "bf23b734af851a2aabc8229777c68dac038bcd4d",
                 "shasum": ""
             },
             "require": {
@@ -1682,10 +1682,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phparkitect-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.113"
+                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.114"
             },
-            "time": "2026-12-19T16:06:22+00:00",
-            "published-time": "2026-12-19T16:06:31+00:00"
+            "time": "2026-12-20T15:59:20+00:00",
+            "published-time": "2026-12-20T16:03:46+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -1693,12 +1693,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "3dce74417238a36ea507d1433ee860f28bccb898"
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/3dce74417238a36ea507d1433ee860f28bccb898",
-                "reference": "3dce74417238a36ea507d1433ee860f28bccb898",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
                 "shasum": ""
             },
             "require": {
@@ -1724,7 +1724,7 @@
                 "phpmailer/phpmailer": "<7.5.0",
                 "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
-                "twig/twig": "<3.31.1",
+                "twig/twig": "<3.32.0",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
@@ -1742,7 +1742,7 @@
                 "phpmailer/phpmailer": "^7.5.0",
                 "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
-                "twig/twig": "^3.31.1",
+                "twig/twig": "^3.32.0",
                 "vonage/client-core": "^4.15.0"
             },
             "suggest": {
@@ -1767,7 +1767,7 @@
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
-                "twig/twig": "Required to use the Twig View engine (^3.31.1).",
+                "twig/twig": "Required to use the Twig View engine (^3.32.0).",
                 "vonage/client-core": "Required to use the default SMS adapter (^4.15.0)."
             },
             "default-branch": true,
@@ -1797,8 +1797,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-19T16:59:41+00:00",
-            "published-time": "2026-12-19T16:59:46+00:00"
+            "time": "2026-12-20T17:12:57+00:00",
+            "published-time": "2026-12-20T17:13:02+00:00"
         },
         {
             "name": "webmozart/assert",
