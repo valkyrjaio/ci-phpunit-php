@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "221cf0c0f614e3a6601230bee183b08b",
+    "content-hash": "ecca79ec7ee214cd615ae9cca6f50fd3",
     "packages": [],
     "packages-dev": [
         {
@@ -1693,12 +1693,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
+                "reference": "1a30f5c5ab053942cb8af3430531ba9664e0085f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
-                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/1a30f5c5ab053942cb8af3430531ba9664e0085f",
+                "reference": "1a30f5c5ab053942cb8af3430531ba9664e0085f",
                 "shasum": ""
             },
             "require": {
@@ -1724,7 +1724,7 @@
                 "phpmailer/phpmailer": "<7.5.0",
                 "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
-                "twig/twig": "<3.32.0",
+                "twig/twig": "<3.32.1",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
@@ -1742,7 +1742,7 @@
                 "phpmailer/phpmailer": "^7.5.0",
                 "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
-                "twig/twig": "^3.32.0",
+                "twig/twig": "^3.32.1",
                 "vonage/client-core": "^4.15.0"
             },
             "suggest": {
@@ -1767,7 +1767,7 @@
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
-                "twig/twig": "Required to use the Twig View engine (^3.32.0).",
+                "twig/twig": "Required to use the Twig View engine (^3.32.1).",
                 "vonage/client-core": "Required to use the default SMS adapter (^4.15.0)."
             },
             "default-branch": true,
@@ -1797,8 +1797,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-20T17:12:57+00:00",
-            "published-time": "2026-12-20T17:13:02+00:00"
+            "time": "2026-12-21T21:05:31+00:00",
+            "published-time": "2026-12-21T21:05:38+00:00"
         },
         {
             "name": "webmozart/assert",
