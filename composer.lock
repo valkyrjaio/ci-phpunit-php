@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "01c8826ba860e5f4d5bcd6eaa00ad0da",
+    "content-hash": "0ba78cb488788fc18d59cba7b9a36e41",
     "packages": [
         {
             "name": "fakerphp/faker",
