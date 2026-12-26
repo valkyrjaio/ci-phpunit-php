@@ -202,16 +202,16 @@
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.6.2",
+            "version": "2.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd"
+                "reference": "3cecfccb76385ca591302f0b1ee66f57e1b63652"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
-                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/3cecfccb76385ca591302f0b1ee66f57e1b63652",
+                "reference": "3cecfccb76385ca591302f0b1ee66f57e1b63652",
                 "shasum": ""
             },
             "require": {
@@ -266,7 +266,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.6.2"
+                "source": "https://github.com/guzzle/promises/tree/2.6.3"
             },
             "funding": [
                 {
@@ -282,8 +282,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T03:45:23+00:00",
-            "published-time": "2026-11-21T03:46:19+00:00"
+            "time": "2026-12-25T19:48:14+00:00",
+            "published-time": "2026-12-25T19:49:24+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
@@ -4150,16 +4150,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.25.6",
+            "version": "v26.25.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "f7fe4232964a93853039552fe7f3139810a380db"
+                "reference": "344cb1dcf41d0dfb9979af909dba89c9c0d05e49"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/f7fe4232964a93853039552fe7f3139810a380db",
-                "reference": "f7fe4232964a93853039552fe7f3139810a380db",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/344cb1dcf41d0dfb9979af909dba89c9c0d05e49",
+                "reference": "344cb1dcf41d0dfb9979af909dba89c9c0d05e49",
                 "shasum": ""
             },
             "require": {
@@ -4255,10 +4255,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.6"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.7"
             },
-            "time": "2026-12-24T18:41:32+00:00",
-            "published-time": "2026-12-24T18:41:42+00:00"
+            "time": "2026-12-25T18:42:17+00:00",
+            "published-time": "2026-12-25T18:43:27+00:00"
         }
     ],
     "aliases": [],
