@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5ce82b07bb8b698b9eb9597967210c00",
+    "content-hash": "18daf9c1698ff7750ecc31154b8790ac",
     "packages": [],
     "packages-dev": [
         {
@@ -1641,16 +1641,16 @@
         },
         {
             "name": "valkyrja/ci-phparkitect",
-            "version": "v26.7.117",
+            "version": "v26.7.118",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phparkitect-php.git",
-                "reference": "b250a6590d45cb11ad4db56b90004bdcd5c6b44e"
+                "reference": "54fd0220f2369753ce7f2133e04de62b836cc45b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/b250a6590d45cb11ad4db56b90004bdcd5c6b44e",
-                "reference": "b250a6590d45cb11ad4db56b90004bdcd5c6b44e",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phparkitect-php/zipball/54fd0220f2369753ce7f2133e04de62b836cc45b",
+                "reference": "54fd0220f2369753ce7f2133e04de62b836cc45b",
                 "shasum": ""
             },
             "require": {
@@ -1682,10 +1682,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phparkitect-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.117"
+                "source": "https://github.com/valkyrjaio/ci-phparkitect-php/tree/v26.7.118"
             },
-            "time": "2026-12-25T17:33:13+00:00",
-            "published-time": "2026-12-25T17:33:23+00:00"
+            "time": "2026-12-26T16:52:26+00:00",
+            "published-time": "2026-12-26T16:52:36+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -1693,12 +1693,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "344cb1dcf41d0dfb9979af909dba89c9c0d05e49"
+                "reference": "07f1af153aeeaa0e273a91e17fa79ec7d36056fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/344cb1dcf41d0dfb9979af909dba89c9c0d05e49",
-                "reference": "344cb1dcf41d0dfb9979af909dba89c9c0d05e49",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/07f1af153aeeaa0e273a91e17fa79ec7d36056fd",
+                "reference": "07f1af153aeeaa0e273a91e17fa79ec7d36056fd",
                 "shasum": ""
             },
             "require": {
@@ -1714,7 +1714,7 @@
                 "filp/whoops": "<2.19.5",
                 "firebase/php-jwt": "<7.3.1",
                 "google/cloud-pubsub": "<2.26.0",
-                "guzzlehttp/guzzle": "<7.19.1",
+                "guzzlehttp/guzzle": "<7.19.2",
                 "league/flysystem": "<3.36.0",
                 "league/flysystem-aws-s3-v3": "<3.35.3",
                 "mailgun/mailgun-php": "<4.5.3",
@@ -1732,7 +1732,7 @@
                 "filp/whoops": "^2.19.5",
                 "firebase/php-jwt": "^7.3.1",
                 "google/cloud-pubsub": "^2.26.0",
-                "guzzlehttp/guzzle": "^7.19.1",
+                "guzzlehttp/guzzle": "^7.19.2",
                 "league/flysystem": "^3.36.0",
                 "league/flysystem-aws-s3-v3": "^3.35.3",
                 "mailgun/mailgun-php": "^4.5.3",
@@ -1755,7 +1755,7 @@
                 "filp/whoops": "Required to use the default Throwable handler (^2.19.5)",
                 "firebase/php-jwt": "Required to use the default Jwt adapter (^7.3.1)",
                 "google/cloud-pubsub": "Required to use the Pub/Sub Queue processor (^2.26.0).",
-                "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.19.1).",
+                "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.19.2).",
                 "league/flysystem": "Required to use the default Filesystem adapter (^3.36.0).",
                 "league/flysystem-aws-s3-v3": "Required to use the s3 Filesystem adapter (^3.35.3)",
                 "mailgun/mailgun-php": "Required to use the Mailgun Mail adapter (^4.5.3).",
@@ -1797,8 +1797,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-25T18:42:17+00:00",
-            "published-time": "2026-12-25T18:42:22+00:00"
+            "time": "2026-12-26T17:41:47+00:00",
+            "published-time": "2026-12-26T17:41:52+00:00"
         },
         {
             "name": "webmozart/assert",
