@@ -1,6 +1,12 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phpunit/compare/v26.6.113...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phpunit/compare/v26.6.114...26.x)
+
+## [v26.6.114](https://github.com/valkyrjaio/phpunit/compare/v26.6.113...v26.6.114) - 2026-12-29
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpunit-php/pull/492
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpunit-php/pull/493
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpunit-php/pull/494
 
 ## [v26.6.113](https://github.com/valkyrjaio/phpunit/compare/v26.6.112...v26.6.113) - 2026-12-27
 
